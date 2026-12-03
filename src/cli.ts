@@ -19,7 +19,7 @@ import { Session } from "./connect.js";
 import { errorText, UsageError } from "./errors.js";
 import { Output } from "./format.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 /** What a command is given when it runs */
 export interface CommandContext
